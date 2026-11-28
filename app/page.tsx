@@ -419,7 +419,7 @@ export default async function Home() {
         <div className="mcFooterTop">
           <a href="#top" className="mcBrand" aria-label="Back to top"><span className="mcBrandMark" aria-hidden="true"><i /></span><span>NASH <b>AI</b> MARKETS</span></a>
           <p>Structured market preparation for traders who value evidence, scenarios and risk awareness.</p>
-          <div><Link href="/terminal">Terminal</Link><Link href="/pricing">Pricing</Link><Link href="/waitlist">Launch waiting list</Link><Link href="/about">About</Link><Link href="/help">Help</Link><Link href="/contact">Contact</Link></div>
+          <div><Link href="/terminal">Terminal</Link><Link href="/pricing">Pricing</Link><Link href="/waitlist">Launch waiting list</Link><Link href="/about">About</Link><Link href="/help">Help</Link><Link href="/contact">Contact</Link><Link href="/slatefield" prefetch={false}>SLATEFIELD roofing calculators</Link></div>
           <div><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/risk-disclaimer">Risk disclaimer</Link><a href={portalUrl}>Manage subscription</a></div>
         </div>
         <div className="mcFooterBottom">

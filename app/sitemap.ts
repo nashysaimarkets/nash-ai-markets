@@ -1,3 +1,4 @@
+import { calculatorRoutes } from "./slatefield/render.mjs";
 import type { MetadataRoute } from "next";
 
 const publicRoutes = [
@@ -35,5 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
   ];
-  return [...existingRoutes, ...pocketRoutes];
+  const roofingRoutes = calculatorRoutes.map(url => ({ url }));
+  return [...existingRoutes, ...pocketRoutes, ...roofingRoutes];
 }
