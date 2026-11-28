@@ -8,6 +8,8 @@ import { resolveSupabasePublicConfig } from "./utils/supabase/config.ts";
  * sessions established by the browser PKCE callback.
  */
 export async function middleware(request: NextRequest) {
+  const path = request.nextUrl.pathname;
+  if (path === "/slatefield" || path.startsWith("/slatefield/")) return NextResponse.next();
   let response = NextResponse.next({
     request: {
       headers: request.headers,
